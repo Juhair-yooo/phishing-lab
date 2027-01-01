@@ -144,3 +144,12 @@ bash: ./thanks.html: Permission denied
 └─$ sudo apt install -y python3-venv
 
 
+##Captured logs(diff terminal)
+
+┌──(juhair㉿kali)-[~]
+└─$ cat ~/phishing-lab/captured.log
+
+
+
+
+
