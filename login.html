@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ brand }} - Sign in</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: #f2f4f8;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; color: #1f2933;
+    }
+    .card {
+      background: #fff; width: 380px; padding: 32px;
+      border-radius: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.10);
+    }
+    .logo {
+      width: 44px; height: 44px; border-radius: 10px;
+      background: #2563eb; color: #fff; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 18px; font-size: 18px;
+    }
+    h1 { font-size: 20px; margin-bottom: 6px; }
+    p.sub { font-size: 13px; color: #6b7280; margin-bottom: 22px; }
+    label { display: block; font-size: 13px; margin-bottom: 6px; font-weight: 600; }
+    input {
+      width: 100%; padding: 10px 12px; margin-bottom: 16px;
+      border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px;
+    }
+    input:focus { outline: 2px solid #2563eb; border-color: #2563eb; }
+    button {
+      width: 100%; padding: 11px; background: #2563eb; color: #fff;
+      border: none; border-radius: 6px; font-size: 15px; cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    .msg {
+      background: #ecfdf5; color: #065f46; font-size: 13px;
+      padding: 10px; border-radius: 6px; margin-bottom: 18px;
+    }
+    .foot { font-size: 12px; color: #9ca3af; margin-top: 18px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">N</div>
+    <h1>{{ brand }}</h1>
+    <p class="sub">Sign in to continue to your account.</p>
+
+    {% if message %}
+      <div class="msg">{{ message }}</div>
+    {% endif %}
+
+    <form action="/login" method="POST" autocomplete="on">
+      <label for="username">Email or username</label>
+      <input type="text" id="username" name="username" required autofocus>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" required>
+
+      <button type="submit">Sign in</button>
+    </form>
+
+    <div class="foot">Educational demo page. Not affiliated with any real service.</div>
+  </div>
+</body>
+</html>
