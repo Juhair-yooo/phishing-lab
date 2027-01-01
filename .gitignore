@@ -1,0 +1,6 @@
+captured.json
+captured.log
+venv/
+.venv/
+__pycache__/
+*.pyc
