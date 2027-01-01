@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ brand }} - Captures</title>
+  <style>
+    body { font-family: "Segoe UI", Arial, sans-serif; background: #f2f4f8; margin: 0; padding: 30px; }
+    h1 { font-size: 20px; margin-bottom: 4px; }
+    p.sub { color: #6b7280; font-size: 13px; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; background: #fff;
+            border-radius: 8px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+    th, td { padding: 10px 12px; font-size: 13px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+    th { background: #1f2933; color: #fff; }
+    tr:hover td { background: #f9fafb; }
+    .empty { background: #fff; padding: 20px; border-radius: 8px; font-size: 14px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>{{ brand }} - captured credentials</h1>
+  <p class="sub">{{ entries|length }} capture(s). Delete captured.json when you finish.</p>
+
+  {% if entries %}
+  <table>
+    <tr><th>Time</th><th>Username</th><th>Password</th><th>IP</th><th>User agent</th></tr>
+    {% for e in entries %}
+    <tr>
+      <td>{{ e.time }}</td>
+      <td>{{ e.username }}</td>
+      <td>{{ e.password }}</td>
+      <td>{{ e.ip }}</td>
+      <td>{{ e.user_agent }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+  {% else %}
+  <div class="empty">No captures yet. Send the link to your tester.</div>
+  {% endif %}
+</body>
+</html>
