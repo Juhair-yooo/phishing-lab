@@ -3,32 +3,7 @@
 A small educational credential-harvesting page for a cybersecurity lab.
 Built with Flask so it runs anywhere Kali runs, including behind a public HTTPS tunnel.
 
-## What it demonstrates
 
-- How a login page collects and stores credentials.
-- What metadata a target leaks (IP, user agent, timestamp).
-- Why HTTPS and browser warnings matter for user trust.
-- How to expose a local demo page to another device safely.
-
-## Features
-
-- Generic, non-branded login page (edit `BRAND_NAME` in `app.py`).
-- Logs username, password, IP, user agent, and time.
-- Dashboard at `/dashboard` to review captures.
-- Health endpoint at `/health` (returns JSON status and capture count).
-- Clean, plain HTML/CSS so you can restyle it for any demo.
-
-## Files in this repo
-
-| File | Purpose |
-|---|---|
-| `app.py` | Flask app: routes, capture logic, dashboard auth |
-| `templates/login.html` | The phishing login page |
-| `templates/thanks.html` | Success page shown after submit |
-| `templates/dashboard.html` | Table view of captured credentials |
-| `requirements.txt` | Python dependencies |
-| `.gitignore` | Keeps captured data out of git |
-| `README.md` | This file |
 
 ## Run it on Kali
 
@@ -106,7 +81,7 @@ The `.gitignore` already stops these files from being committed, but delete them
 
 
 
-##fixed issues (from bottom to top)
+## fixed issues (from bottom to top)
 ┌──(venv)(juhair㉿kali)-[~/phishing-lab]
 └─$ ./thanks.html                                                                                                                                                                                     
 bash: ./thanks.html: Permission denied
@@ -144,7 +119,7 @@ bash: ./thanks.html: Permission denied
 └─$ sudo apt install -y python3-venv
 
 
-##Captured logs(diff terminal)
+## Captured logs(diff terminal)
 
 ┌──(juhair㉿kali)-[~]
 └─$ cat ~/phishing-lab/captured.log
