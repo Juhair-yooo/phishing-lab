@@ -19,11 +19,9 @@ python app.py
 
 Then open: http://localhost:8000
 
-## Give someone the link
 
-The page must be reachable from their device, not just your laptop.
 
-**Option A - quick public tunnel (no account needed):**
+**Option A - quick public tunnel (if u wanna give the link to someone else):**
 
 ```bash
 cloudflared tunnel --url http://localhost:8000
@@ -39,26 +37,7 @@ ip a   # find your Kali IP, e.g. 192.168.1.50
 
 Send: http://192.168.1.50:8000
 
-## Dashboard
 
-- URL: http://localhost:8000/dashboard (or your tunnel URL + /dashboard)
-- Default login: `admin` / `changeme123`
-- Change these before sharing the link by editing `DASH_USER` and `DASH_PASS` in `app.py`.
-- Shows: time, username, password, IP, and user agent of every capture.
-
-## Changing the look
-
-- Brand name: edit `BRAND_NAME` in `app.py`.
-- Colours and layout: edit `templates/login.html` (CSS is inline at the top).
-- Logo letter: the `.logo` div in `login.html` shows "N" - change it to match your brand.
-
-## Cleanup after the demo
-
-```bash
-rm -f captured.json captured.log
-```
-
-The `.gitignore` already stops these files from being committed, but delete them locally too.
 
 ## Rules followed (ethics checklist)
 
@@ -125,6 +104,15 @@ bash: ./thanks.html: Permission denied
 └─$ cat ~/phishing-lab/captured.log
 
 
+## ⚠️ Disclaimer
 
+This project is shared for educational purposes only.
+
+The author provides this code "as is", with no warranty of any kind, and accepts no responsibility or liability for how anyone else uses it, any damage it causes, or any consequences — legal or otherwise — arising from its use or misuse.
+By using, copying, or modifying this code, you agree that you are solely responsible for your own actions and for complying with the laws that apply to you.
+If any part of this project can be used to test, access, or affect systems or accounts, it is intended only for systems and accounts you own, or have explicit permission to test. Using it against anything else may be illegal where you live.
+License
+
+Released under the MIT License — free to use, copy, modify, and distribute, with no warranty, as stated in the license text.
 
 
