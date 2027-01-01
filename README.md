@@ -101,3 +101,46 @@ The `.gitignore` already stops these files from being committed, but delete them
 - SET (Social Engineering Toolkit) version for comparison.
 - HTTPS with a self-signed certificate via `stunnel`.
 - Logging to SQLite instead of JSON for easier querying.
+
+
+
+
+
+##fixed issues (from bottom to top)
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ ./thanks.html                                                                                                                                                                                     
+bash: ./thanks.html: Permission denied
+
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ cd ~/phishing-lab                                                                                                                                                                                 
+
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ mkdir -p templates                                                                                                                                                                                
+
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ mv login.html thanks.html dashboard.html templates/                                                                                                                                               
+
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ ls templates/                          
+
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ cd ~/phishing-lab && find . -name "*.html" -o -name "app.py" | head -20   
+
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ python app.py             
+┌──(venv)(juhair㉿kali)-[~/phishing-lab]
+└─$ pip install -r requirements.txt
+┌──(juhair㉿kali)-[~/phishing-lab]
+└─$ source venv/bin/activate
+
+┌──(juhair㉿kali)-[~]
+└─$ cd phishing-lab
+
+┌──(juhair㉿kali)-[~/phishing-lab]
+└─$ python3 -m venv venv
+┌──(juhair㉿kali)-[~]
+└─$ git clone https://github.com/Juhair-yooo/phishing-lab.git
+┌──(juhair㉿kali)-[~]
+└─$ sudo apt install -y python3-venv
+
+
